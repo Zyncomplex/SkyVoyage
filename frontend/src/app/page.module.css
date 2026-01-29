@@ -1,0 +1,302 @@
+.main {
+  padding: 2rem 0;
+  min-height: 100vh;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 4rem;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: 800;
+  letter-spacing: -0.025em;
+}
+
+.logoText {
+  color: white;
+}
+
+.logoDot {
+  color: var(--primary);
+}
+
+.nav {
+  display: flex;
+  gap: 2rem;
+}
+
+.nav a {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #94a3b8;
+  transition: color 0.2s;
+}
+
+.nav a:hover {
+  color: white;
+}
+
+.hero {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.title {
+  font-size: 3.5rem;
+  font-weight: 800;
+  margin-bottom: 1rem;
+  background: linear-gradient(to bottom right, #ffffff, #94a3b8);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.subtitle {
+  font-size: 1.25rem;
+  color: #94a3b8;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.searchSection {
+  padding: 2rem;
+  margin-bottom: 4rem;
+  max-width: 1000px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.searchForm {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr) auto;
+  gap: 1.5rem;
+  align-items: flex-end;
+}
+
+.formGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.formGroup label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #94a3b8;
+}
+
+.searchButton {
+  background: var(--primary);
+  color: white;
+  padding: 0.75rem 2rem;
+  height: 48px;
+}
+
+.searchButton:hover {
+  background: var(--primary-hover);
+  transform: translateY(-1px);
+}
+
+.resultsSection {
+  margin-top: 4rem;
+}
+
+.resultsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+.offerCard {
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.offerHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.airlineInfo {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.airlineLogoPlaceholder {
+  width: 32px;
+  height: 32px;
+  background: var(--glass-border);
+  border-radius: 50%;
+}
+
+.airlineName {
+  font-weight: 600;
+}
+
+.price {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.routeInfo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.timePoint {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.time {
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.iata {
+  font-size: 0.875rem;
+  color: #94a3b8;
+}
+
+.durationLine {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.duration {
+  font-size: 0.75rem;
+  color: #94a3b8;
+}
+
+.line {
+  width: 100%;
+  height: 2px;
+  background: var(--glass-border);
+  position: relative;
+}
+
+.line::after {
+  content: '';
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 6px;
+  height: 6px;
+  background: var(--primary);
+  border-radius: 50%;
+}
+
+.type {
+  font-size: 0.75rem;
+  color: #10b981;
+  font-weight: 600;
+}
+
+.offerFooter {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: auto;
+}
+
+.expires {
+  font-size: 0.75rem;
+  color: #f43f5e;
+  font-weight: 500;
+}
+
+.selectButton {
+  background: var(--glass-border);
+  color: white;
+  padding: 0.5rem 1rem;
+  font-size: 0.875rem;
+}
+
+.selectButton:hover {
+  background: var(--primary);
+}
+
+@media (max-width: 1024px) {
+  .searchForm {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .searchButton {
+    grid-column: span 2;
+  }
+}
+
+.errorBanner {
+  background: rgba(244, 63, 94, 0.1);
+  border: 1px solid rgba(244, 63, 94, 0.2);
+  color: #fb7185;
+  padding: 1rem;
+  border-radius: 0.5rem;
+  margin-bottom: 2rem;
+  text-align: center;
+  max-width: 1000px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.loadingContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+  margin: 4rem 0;
+  color: #94a3b8;
+}
+
+.spinner {
+  width: 40px;
+  height: 40px;
+  border: 4px solid var(--glass-border);
+  border-top-color: var(--primary);
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.airlineLogo {
+  width: 32px;
+  height: 32px;
+  object-fit: contain;
+}
+
+@media (max-width: 640px) {
+  .searchForm {
+    grid-template-columns: 1fr;
+  }
+
+  .searchButton {
+    grid-column: span 1;
+  }
+
+  .title {
+    font-size: 2.5rem;
+  }
+}

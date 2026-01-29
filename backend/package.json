@@ -1,0 +1,31 @@
+{
+  "name": "skyvoyage",
+  "version": "1.0.0",
+  "description": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Zyncomplex/SkyVoyage.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Zyncomplex/SkyVoyage/issues"
+  },
+  "homepage": "https://github.com/Zyncomplex/SkyVoyage#readme",
+  "dependencies": {
+    "@duffel/api": "^4.21.5",
+    "@types/node": "^25.1.0",
+    "dotenv": "^17.2.3",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
